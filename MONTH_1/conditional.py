@@ -154,3 +154,110 @@ if year % 400 == 0 or (year % 4 == 0  and year % 100 != 0):
     print("leap year")
 else:
     print("not a leap year")
+
+
+num = int(input("enter a number: "))
+if num > 0 :
+    print("it is positive")
+elif num < 0:
+    print("it is negative")
+else:
+    print("zero")
+
+a= int(input("enter number a : "))
+b = int(input("enter number b : "))
+
+if a > b :
+    print("first number is greater")
+elif a < b:
+    print("first number is smaller ")
+else:
+    print("both are equal")
+
+age= int(input("enter number a : "))
+
+if age >= 0 and age <= 12:
+    print("child")
+elif age < 0:
+    print("cannot take negative values as age")
+elif age >= 13 and age <= 17:
+    print("teenager")
+elif age >=18 and age <= 59:
+    print("adult")
+else:
+    print("senior")
+
+marks = int(input("enter your marks: "))
+if marks < 0 or marks > 100:
+    print("marks not valid enter valid marks")
+elif marks <=59:
+    print("F")
+elif marks <=69:
+    print("D")
+elif marks <=79:
+    print("C")
+elif marks <=89:
+    print("B")
+else:
+    print("A")
+
+
+temp = int(input("enter temperature: "))
+if temp <= 20:
+    print("cold")
+elif temp <= 30:
+    print("warm")
+else:
+    print("very hot")
+
+color = input("enter the color : ").lower()
+if color == 'red':
+    print("stop")
+elif color == "yellow":
+    print("wait")
+elif color == 'green':
+    print("go")
+else:
+    print("invalid operations")
+
+
+day = int(input("enter number between 1 -  7: "))
+if day == 1:
+    print("monday")
+elif day == 2:
+    print("tuesday")
+elif day == 3:
+    print("wednesday")
+elif day == 4:
+    print("thursday")
+elif day == 5:
+    print("friday")
+elif day == 6:
+    print("saturday")
+elif day == 7:
+    print("sunday")
+else:
+    print("invalid number")
+
+
+text = input("enter single character/ digit / symbol")
+
+if text.isupper():
+    print("it is upper case")
+
+elif text.islower():
+    print("it is lower case")
+elif text.isdigit():
+    print("it s number")
+else:
+    print("it is a symbol")
+
+num = int(input("enter a number: "))
+if num % 3 ==0 and num %5 ==0:
+    print("FizzBuzz")
+elif num % 3 == 0:
+    print("Fizz")
+elif num % 5 == 0:
+    print("Buzz")
+else:
+    print(str(num))
