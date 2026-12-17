@@ -261,3 +261,127 @@
 #     print("Buzz")
 # else:
 #     print(str(num))
+
+
+# num = int(input("enter a number: "))
+# if num > 0 and num % 2 ==0:
+#     print("Positive and Even")
+# elif num < 0:
+#     print("Not Positive")
+# else:
+#     print("Positive and Odd")
+
+
+# a = int(input("enter a number 1: "))
+# b = int(input("enter a number 2: "))
+# c = int(input("enter a number 3: "))
+
+# if a > b:
+#     if a > c:
+#         print(a,' is the largest')
+#     else:
+#         print(c," is the largest")
+# else:
+#     if b > c:
+#         print(b, "is the largest")
+#     else:
+#         print(c," is the largest")
+
+# a = int(input("enter a number 1: "))
+# b = int(input("enter a number 2: "))
+# c = int(input("enter a number 3: "))
+
+# if a < b:
+#     if a < c:
+#         print(a,' is the largest')
+#     else:
+#         print(c," is the largest")
+# else:
+#     if b < c:
+#         print(b, "is the largest")
+#     else:
+#         print(c," is the largest")
+
+
+# age = int(input("enter your age: "))
+# if age >= 18:
+#     passed = input("did you pass the test (yes/no): ").lower()
+#     if passed == "yes":
+#         print("eligible for driving licence")
+#     else:
+#         print("driving test has not passed")
+# else:
+#     print("not eligible for driving due to age")
+
+
+# correct_username = "admin"
+# correct_password = "12345"
+
+# username = input("enter your username: ")
+# password =input("enter your password: ")
+
+# if username == correct_username:
+#     if password == correct_password:
+#         print("Login Successful")
+#     else:
+#         print("Incorrect password")
+# else:
+#     print("incorrect username")
+
+# balance = 5000
+# withdraw = int(input("enter amount to with draw: "))
+# if withdraw >0:
+#     if withdraw <= balance:
+#         print("Withdrawal Successful")
+#     else:
+#         print("Insufficient Balance")
+# else:
+#     print("Invalid Withdrawal Amount")
+
+
+# attendance = int(input("enter your attendance: "))
+# assignment = int(input("enter your assessment marks:  "))
+# if attendance >= 75:
+#     if assignment >= 40:
+#         print("you can appear for exam")
+#     else:
+#         print("assignment marks is not up to the mark")
+# else:
+#     print("Not eligible due to attendance")
+
+
+# percent= int(input("enter your percentage: "))
+# family_income = int(input("enter your family income: "))
+# if percent >=80:
+#     if family_income < 300000:
+#         print("Eligible for scholarship")
+#     else:
+#         print("Income criteria not satisfied")
+# else:
+#     print("Not eligible due to marks")
+
+
+member = input("are you a member(yes/no): ").lower
+purchase = 2000
+if member == 'yes':
+    if purchase >= 2000:
+        print("applied 20 percent discount ")
+    else:
+        print("applied 10 percent discount")
+else:
+    print("no discount")
+
+    a = int(input("Enter side 1: "))
+b = int(input("Enter side 2: "))
+c = int(input("Enter side 3: "))
+
+if a + b > c and a + c > b and b + c > a:
+    if a == b and b == c:
+        print("Equilateral Triangle")
+    else:
+        if a == b or b == c or a == c:
+            print("Isosceles Triangle")
+        else:
+            print("Scalene Triangle")
+else:
+    print("Invalid Triangle")
