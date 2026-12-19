@@ -13,12 +13,6 @@
 # print(a)
 # print(b)
 
-
-
-
-
-
-
 # ages= [20,21,111,11,34,5,67,8]
 # print(ages)
 # total = sum(ages)

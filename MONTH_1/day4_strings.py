@@ -34,5 +34,62 @@
 
 # url = "http://google.com"
 # print(url.startswith("https"))
-email = 'chandan66266@gmail.com'
-print(email.endswith(".com"))
+# email = 'chandan66266@gmail.com'
+# print(email.endswith(".com"))
+
+# text = "chandana"
+# count = 0
+# for i in range(text):
+#     count += 1
+# print(count)
+
+# text = input("enter a string: ")
+# result =""
+# for char in text :
+#     ascii_value=ord(char)
+#     uppercase = chr(ascii_value - 32)
+#     result += uppercase
+# print(result)
+
+
+# text = input("enter a string: ")
+# result =""
+# for char in text :
+#     ascii_value=ord(char)
+#     lowercase = chr(ascii_value + 32)
+#     result += lowercase
+# print(result)
+
+
+# text =input("enter your text here: ")
+# result=""
+# for char in text:
+#     result  = char + result
+# print(result)
+
+# text = input("enter your text here: ")
+# target =input("enter your target: ")
+# count = 0
+# for char in text:
+#     if char == target:
+#         count += 1
+# print(count)
+
+text = input("Enter your text: ")
+sub = input("Enter your substring: ")
+
+found = -1
+
+for i in range(len(text) - len(sub) + 1):
+    match = True
+
+    for j in range(len(sub)):
+        if text[i + j] != sub[j]:
+            match = False
+            break
+
+    if match:
+        found = i
+        break
+
+print(found)
