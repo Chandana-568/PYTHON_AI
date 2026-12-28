@@ -1,0 +1,6 @@
+1- class is a blueprint , object is real data holder
+2- int runs automatically object
+3- self refer to current object
+4- instance variable  - unique per objects
+5- class variable - shared to all 
+6- methods inside class - object's own data
