@@ -19,8 +19,3 @@ for a in animals:
 
 from abc import ABC, abstractmethod
 
-class Animal(ABC):
-    @abstractmethod
-    def sound(self):
-class Dog(Animal):
-    pass
