@@ -15,4 +15,4 @@
 
 5. Class Methods: Methods that work with class-level data using cls. They are defined using the @classmethod decorator.
 
-6. Static Methods: Methods that don't require self or cls. They are defined using @staticmethod and perform independent operations related to the class.
+6. Static Methods: Methods that don't require self or cls. They are defined using @staticmethod and perform independent operations related to the class.hello i love me
